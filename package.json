@@ -29,6 +29,7 @@
     "build": "tsup",
     "dev": "tsup --watch",
     "clean": "rm -rf dist",
+    "prepare": "pnpm build",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test src/*.test.ts",
     "lint": "biome check src",
